@@ -1,3 +1,4 @@
+- pkg:nuget/BootstrapBlazor.MaterialDesign@11.0.0
 - pkg:nuget/BootstrapBlazor.MaterialDesign@7.0.0
 - pkg:nuget/BootstrapBlazor.MaterialDesign@8.0.0
 - pkg:nuget/BootstrapBlazor.MaterialDesign@8.0.1
