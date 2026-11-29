@@ -26,3 +26,4 @@
 - pkg:nuget/Unreal.Core@2.3.0
 - pkg:nuget/Unreal.Core@2.3.1
 - pkg:nuget/Unreal.Core@2.4.0
+- pkg:nuget/Unreal.Core@3.1.1
