@@ -20,6 +20,7 @@
 - pkg:nuget/Tooark.Notifications@2.1.8
 - pkg:nuget/Tooark.Notifications@2.3.0
 - pkg:nuget/Tooark.Notifications@3.2.0
+- pkg:nuget/Tooark.Notifications@4.12.0
 - pkg:nuget/Tooark.Notifications@4.6.0
 - pkg:nuget/Tooark.Notifications@4.7.3
 - pkg:nuget/Tooark.Notifications@4.9.0
