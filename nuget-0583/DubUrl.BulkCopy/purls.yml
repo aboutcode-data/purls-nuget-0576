@@ -80,3 +80,4 @@
 - pkg:nuget/DubUrl.BulkCopy@0.69.0
 - pkg:nuget/DubUrl.BulkCopy@0.70.0
 - pkg:nuget/DubUrl.BulkCopy@0.78.0
+- pkg:nuget/DubUrl.BulkCopy@0.80.0
