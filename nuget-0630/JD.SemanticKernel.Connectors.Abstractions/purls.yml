@@ -1,3 +1,11 @@
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.100
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.101
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.102
 - pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.24
 - pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.25
 - pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.26
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.67
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.71
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.77
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.78
+- pkg:nuget/JD.SemanticKernel.Connectors.Abstractions@0.1.92
