@@ -204,6 +204,7 @@
 - pkg:nuget/Umbraco.Cms.Tests.Integration@17.5.0
 - pkg:nuget/Umbraco.Cms.Tests.Integration@17.8.0
 - pkg:nuget/Umbraco.Cms.Tests.Integration@18.3.0
+- pkg:nuget/Umbraco.Cms.Tests.Integration@18.4.0-rc2
 - pkg:nuget/Umbraco.Cms.Tests.Integration@19.0.0-beta1
 - pkg:nuget/Umbraco.Cms.Tests.Integration@9.0.0
 - pkg:nuget/Umbraco.Cms.Tests.Integration@9.0.0-rc002
