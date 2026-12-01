@@ -8,3 +8,7 @@
 - pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.36
 - pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.38
 - pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.40
+- pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.44
+- pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.53
+- pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.56
+- pkg:nuget/EdgePDF.Viewer.OCR.Blazor@12.3.5.59
