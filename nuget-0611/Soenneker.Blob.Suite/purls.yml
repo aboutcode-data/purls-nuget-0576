@@ -481,6 +481,8 @@
 - pkg:nuget/Soenneker.Blob.Suite@11.0.7909
 - pkg:nuget/Soenneker.Blob.Suite@11.0.7910
 - pkg:nuget/Soenneker.Blob.Suite@11.0.7913
+- pkg:nuget/Soenneker.Blob.Suite@11.0.7924
+- pkg:nuget/Soenneker.Blob.Suite@11.0.7925
 - pkg:nuget/Soenneker.Blob.Suite@2.0.1
 - pkg:nuget/Soenneker.Blob.Suite@2.0.2
 - pkg:nuget/Soenneker.Blob.Suite@2.0.470
