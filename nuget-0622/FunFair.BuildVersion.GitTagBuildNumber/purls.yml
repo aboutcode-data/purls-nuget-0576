@@ -536,3 +536,5 @@
 - pkg:nuget/FunFair.BuildVersion.GitTagBuildNumber@6.2.20.2567-main
 - pkg:nuget/FunFair.BuildVersion.GitTagBuildNumber@6.2.20.2568-github-actions
 - pkg:nuget/FunFair.BuildVersion.GitTagBuildNumber@6.2.20.2569-main
+- pkg:nuget/FunFair.BuildVersion.GitTagBuildNumber@6.2.20.2576-main
+- pkg:nuget/FunFair.BuildVersion.GitTagBuildNumber@6.2.20.2577-main
