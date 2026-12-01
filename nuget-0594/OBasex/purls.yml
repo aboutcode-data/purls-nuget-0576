@@ -129,6 +129,8 @@
 - pkg:nuget/OBasex@26.10.35
 - pkg:nuget/OBasex@26.11.1
 - pkg:nuget/OBasex@26.11.16
+- pkg:nuget/OBasex@26.11.30
+- pkg:nuget/OBasex@26.12.1
 - pkg:nuget/OBasex@26.3.26
 - pkg:nuget/OBasex@26.3.27
 - pkg:nuget/OBasex@26.3.28
