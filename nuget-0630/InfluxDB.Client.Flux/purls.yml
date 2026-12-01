@@ -476,3 +476,4 @@
 - pkg:nuget/InfluxDB.Client.Flux@5.1.0-dev.17405
 - pkg:nuget/InfluxDB.Client.Flux@5.1.0-dev.18352
 - pkg:nuget/InfluxDB.Client.Flux@5.1.0-dev.18398
+- pkg:nuget/InfluxDB.Client.Flux@5.1.0-dev.19298
