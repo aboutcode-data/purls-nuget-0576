@@ -24,3 +24,6 @@
 - pkg:nuget/Waystone.Monads@4.2.0
 - pkg:nuget/Waystone.Monads@5.0.0-iter-attempt-5.1
 - pkg:nuget/Waystone.Monads@5.1.0-wide-events.4
+- pkg:nuget/Waystone.Monads@7.0.0-beta.1
+- pkg:nuget/Waystone.Monads@7.0.0-beta.2
+- pkg:nuget/Waystone.Monads@7.1.0-beta.1
