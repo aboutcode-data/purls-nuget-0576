@@ -43,6 +43,7 @@
 - pkg:nuget/Gnoe.Workflow@0.18.6
 - pkg:nuget/Gnoe.Workflow@0.18.7
 - pkg:nuget/Gnoe.Workflow@0.18.8
+- pkg:nuget/Gnoe.Workflow@0.19.3
 - pkg:nuget/Gnoe.Workflow@0.2.0
 - pkg:nuget/Gnoe.Workflow@0.2.1
 - pkg:nuget/Gnoe.Workflow@0.2.10
