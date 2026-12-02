@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.Coordinators.Entities@11.0.486
 - pkg:nuget/Soenneker.Coordinators.Entities@11.0.492
 - pkg:nuget/Soenneker.Coordinators.Entities@11.0.497
+- pkg:nuget/Soenneker.Coordinators.Entities@11.0.500
+- pkg:nuget/Soenneker.Coordinators.Entities@11.0.501
 - pkg:nuget/Soenneker.Coordinators.Entities@3.0.10
 - pkg:nuget/Soenneker.Coordinators.Entities@3.0.100
 - pkg:nuget/Soenneker.Coordinators.Entities@3.0.101
