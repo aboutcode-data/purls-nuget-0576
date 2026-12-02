@@ -12,6 +12,9 @@
 - pkg:nuget/Soenneker.Blazor.FilePond@11.0.4122
 - pkg:nuget/Soenneker.Blazor.FilePond@11.0.4135
 - pkg:nuget/Soenneker.Blazor.FilePond@11.0.4146
+- pkg:nuget/Soenneker.Blazor.FilePond@11.0.4149
+- pkg:nuget/Soenneker.Blazor.FilePond@11.0.4152
+- pkg:nuget/Soenneker.Blazor.FilePond@11.0.4153
 - pkg:nuget/Soenneker.Blazor.FilePond@2.1.1
 - pkg:nuget/Soenneker.Blazor.FilePond@2.1.10
 - pkg:nuget/Soenneker.Blazor.FilePond@2.1.100
