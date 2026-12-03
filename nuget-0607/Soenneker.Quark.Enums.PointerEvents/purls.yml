@@ -1,4 +1,6 @@
 - pkg:nuget/Soenneker.Quark.Enums.PointerEvents@11.0.100
+- pkg:nuget/Soenneker.Quark.Enums.PointerEvents@11.0.102
+- pkg:nuget/Soenneker.Quark.Enums.PointerEvents@11.0.106
 - pkg:nuget/Soenneker.Quark.Enums.PointerEvents@3.0.1
 - pkg:nuget/Soenneker.Quark.Enums.PointerEvents@3.0.3
 - pkg:nuget/Soenneker.Quark.Enums.PointerEvents@3.0.4
