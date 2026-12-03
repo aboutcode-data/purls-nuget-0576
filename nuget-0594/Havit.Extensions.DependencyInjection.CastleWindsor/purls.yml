@@ -3,6 +3,7 @@
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.10
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.11
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.12
+- pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.13
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.2
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.3
 - pkg:nuget/Havit.Extensions.DependencyInjection.CastleWindsor@2.0.6
