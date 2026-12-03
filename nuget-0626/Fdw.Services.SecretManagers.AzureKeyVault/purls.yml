@@ -1,0 +1,4 @@
+- pkg:nuget/Fdw.Services.SecretManagers.AzureKeyVault@1.0.0-rc.5
+- pkg:nuget/Fdw.Services.SecretManagers.AzureKeyVault@1.0.0-rc.6
+- pkg:nuget/Fdw.Services.SecretManagers.AzureKeyVault@1.0.0-rc.6.1
+- pkg:nuget/Fdw.Services.SecretManagers.AzureKeyVault@1.0.0-rc.7
