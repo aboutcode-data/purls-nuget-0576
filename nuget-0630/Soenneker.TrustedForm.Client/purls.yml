@@ -1,5 +1,9 @@
 - pkg:nuget/Soenneker.TrustedForm.Client@11.0.446
 - pkg:nuget/Soenneker.TrustedForm.Client@11.0.452
+- pkg:nuget/Soenneker.TrustedForm.Client@11.0.477
+- pkg:nuget/Soenneker.TrustedForm.Client@11.0.482
+- pkg:nuget/Soenneker.TrustedForm.Client@11.0.487
+- pkg:nuget/Soenneker.TrustedForm.Client@11.0.489
 - pkg:nuget/Soenneker.TrustedForm.Client@3.0.1
 - pkg:nuget/Soenneker.TrustedForm.Client@3.0.10
 - pkg:nuget/Soenneker.TrustedForm.Client@3.0.11
