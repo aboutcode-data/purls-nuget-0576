@@ -380,3 +380,4 @@
 - pkg:nuget/Twilio@7.8.5
 - pkg:nuget/Twilio@7.9.0
 - pkg:nuget/Twilio@7.9.1
+- pkg:nuget/Twilio@8.2.1
