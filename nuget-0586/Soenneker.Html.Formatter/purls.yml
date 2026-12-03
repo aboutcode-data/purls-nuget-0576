@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Html.Formatter@11.0.265
 - pkg:nuget/Soenneker.Html.Formatter@11.0.269
 - pkg:nuget/Soenneker.Html.Formatter@11.0.272
+- pkg:nuget/Soenneker.Html.Formatter@11.0.276
+- pkg:nuget/Soenneker.Html.Formatter@11.0.280
+- pkg:nuget/Soenneker.Html.Formatter@11.0.284
 - pkg:nuget/Soenneker.Html.Formatter@4.0.1
 - pkg:nuget/Soenneker.Html.Formatter@4.0.104
 - pkg:nuget/Soenneker.Html.Formatter@4.0.112
