@@ -12,6 +12,12 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1186
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1190
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1192
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1196
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1197
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1198
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1199
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1202
+- pkg:nuget/Soenneker.GitHub.Repositories.Releases@11.0.1208
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Releases@3.0.100

@@ -12,6 +12,9 @@
 - pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.551
 - pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.557
 - pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.561
+- pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.568
+- pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.569
+- pkg:nuget/Soenneker.Stripe.SetupIntents@11.0.577
 - pkg:nuget/Soenneker.Stripe.SetupIntents@3.0.1
 - pkg:nuget/Soenneker.Stripe.SetupIntents@3.0.10
 - pkg:nuget/Soenneker.Stripe.SetupIntents@3.0.11
