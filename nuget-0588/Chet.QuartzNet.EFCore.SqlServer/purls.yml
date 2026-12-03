@@ -1,1 +1,5 @@
 - pkg:nuget/Chet.QuartzNet.EFCore.SqlServer@1.3.0
+- pkg:nuget/Chet.QuartzNet.EFCore.SqlServer@2.5.1
+- pkg:nuget/Chet.QuartzNet.EFCore.SqlServer@2.7.0
+- pkg:nuget/Chet.QuartzNet.EFCore.SqlServer@2.7.1
+- pkg:nuget/Chet.QuartzNet.EFCore.SqlServer@2.7.2

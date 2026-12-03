@@ -20,6 +20,7 @@
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.13.288
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.14.290-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.14.291-main
+- pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.14.303-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.2.12-aot-tool-rid-pa
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.2.13-pull-2-merge
 - pkg:nuget/Credfeto.Build.Dotnet.Server.linux-x64@0.0.2.14-main
