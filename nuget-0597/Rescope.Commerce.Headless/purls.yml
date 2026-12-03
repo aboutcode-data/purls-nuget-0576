@@ -1,3 +1,7 @@
 - pkg:nuget/Rescope.Commerce.Headless@13.3.9
+- pkg:nuget/Rescope.Commerce.Headless@16.1.18
 - pkg:nuget/Rescope.Commerce.Headless@17.1.46
 - pkg:nuget/Rescope.Commerce.Headless@17.1.47
+- pkg:nuget/Rescope.Commerce.Headless@17.1.50
+- pkg:nuget/Rescope.Commerce.Headless@17.1.56
+- pkg:nuget/Rescope.Commerce.Headless@17.1.57
