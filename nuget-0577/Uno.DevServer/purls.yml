@@ -115,6 +115,7 @@
 - pkg:nuget/Uno.DevServer@6.8.0-dev.364
 - pkg:nuget/Uno.DevServer@6.8.0-dev.436
 - pkg:nuget/Uno.DevServer@6.8.0-dev.437
+- pkg:nuget/Uno.DevServer@6.8.0-dev.443
 - pkg:nuget/Uno.DevServer@7.0.0-dev.1166
 - pkg:nuget/Uno.DevServer@7.0.0-dev.1188
 - pkg:nuget/Uno.DevServer@7.0.0-dev.1189
@@ -219,4 +220,5 @@
 - pkg:nuget/Uno.DevServer@7.1.0-dev.645
 - pkg:nuget/Uno.DevServer@7.1.0-dev.653
 - pkg:nuget/Uno.DevServer@7.1.0-dev.660
+- pkg:nuget/Uno.DevServer@7.1.0-dev.681
 - pkg:nuget/Uno.DevServer@7.1.0-dev.77
