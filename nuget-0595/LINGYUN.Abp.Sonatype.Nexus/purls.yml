@@ -1,4 +1,5 @@
 - pkg:nuget/LINGYUN.Abp.Sonatype.Nexus@10.4.0
+- pkg:nuget/LINGYUN.Abp.Sonatype.Nexus@10.7.0
 - pkg:nuget/LINGYUN.Abp.Sonatype.Nexus@7.4.0.1
 - pkg:nuget/LINGYUN.Abp.Sonatype.Nexus@8.0.3
 - pkg:nuget/LINGYUN.Abp.Sonatype.Nexus@8.1.0
