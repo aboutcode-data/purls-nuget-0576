@@ -1,4 +1,5 @@
 - pkg:nuget/Moryx.AbstractionLayer@10.15.0
+- pkg:nuget/Moryx.AbstractionLayer@10.16.0
 - pkg:nuget/Moryx.AbstractionLayer@5.0.0
 - pkg:nuget/Moryx.AbstractionLayer@5.1.0
 - pkg:nuget/Moryx.AbstractionLayer@5.1.1
