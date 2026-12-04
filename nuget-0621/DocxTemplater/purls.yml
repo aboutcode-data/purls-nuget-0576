@@ -42,3 +42,4 @@
 - pkg:nuget/DocxTemplater@2.7.0-beta.2
 - pkg:nuget/DocxTemplater@3.0.0-beta.1
 - pkg:nuget/DocxTemplater@3.0.0-beta.3
+- pkg:nuget/DocxTemplater@3.0.0-beta.7
