@@ -1,2 +1,5 @@
 - pkg:nuget/iml6yu.Database.Constant@0.0.0.3-beta250424001
 - pkg:nuget/iml6yu.Database.Constant@0.0.0.3-beta250509001
+- pkg:nuget/iml6yu.Database.Constant@1.3.0
+- pkg:nuget/iml6yu.Database.Constant@2.0.0-beta261111001
+- pkg:nuget/iml6yu.Database.Constant@2.0.2-beta261126002
