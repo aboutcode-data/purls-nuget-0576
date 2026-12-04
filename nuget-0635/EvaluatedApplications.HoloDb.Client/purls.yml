@@ -1,2 +1,4 @@
 - pkg:nuget/EvaluatedApplications.HoloDb.Client@1.5.3
 - pkg:nuget/EvaluatedApplications.HoloDb.Client@2.0.0
+- pkg:nuget/EvaluatedApplications.HoloDb.Client@3.0.0
+- pkg:nuget/EvaluatedApplications.HoloDb.Client@3.0.4

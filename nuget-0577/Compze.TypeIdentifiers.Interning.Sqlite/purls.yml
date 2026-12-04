@@ -1,0 +1,4 @@
+- pkg:nuget/Compze.TypeIdentifiers.Interning.Sqlite@0.1.0-alpha
+- pkg:nuget/Compze.TypeIdentifiers.Interning.Sqlite@0.4.3-alpha
+- pkg:nuget/Compze.TypeIdentifiers.Interning.Sqlite@0.6.0-alpha
+- pkg:nuget/Compze.TypeIdentifiers.Interning.Sqlite@0.6.4-alpha
