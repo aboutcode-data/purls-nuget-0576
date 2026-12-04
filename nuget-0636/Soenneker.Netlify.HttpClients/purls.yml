@@ -7,6 +7,11 @@
 - pkg:nuget/Soenneker.Netlify.HttpClients@11.0.184
 - pkg:nuget/Soenneker.Netlify.HttpClients@11.0.187
 - pkg:nuget/Soenneker.Netlify.HttpClients@11.0.190
+- pkg:nuget/Soenneker.Netlify.HttpClients@11.0.194
+- pkg:nuget/Soenneker.Netlify.HttpClients@11.0.197
+- pkg:nuget/Soenneker.Netlify.HttpClients@11.0.198
+- pkg:nuget/Soenneker.Netlify.HttpClients@11.0.201
+- pkg:nuget/Soenneker.Netlify.HttpClients@11.0.202
 - pkg:nuget/Soenneker.Netlify.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Netlify.HttpClients@4.0.111
 - pkg:nuget/Soenneker.Netlify.HttpClients@4.0.114

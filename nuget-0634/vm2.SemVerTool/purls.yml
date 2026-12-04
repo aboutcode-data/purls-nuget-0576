@@ -1,1 +1,7 @@
 - pkg:nuget/vm2.SemVerTool@1.1.1-preview.4
+- pkg:nuget/vm2.SemVerTool@2.0.1-preview.1
+- pkg:nuget/vm2.SemVerTool@2.1.0-preview.1
+- pkg:nuget/vm2.SemVerTool@2.1.2-preview.1
+- pkg:nuget/vm2.SemVerTool@2.1.3-preview.3
+- pkg:nuget/vm2.SemVerTool@2.1.3-preview.8
+- pkg:nuget/vm2.SemVerTool@2.1.4
