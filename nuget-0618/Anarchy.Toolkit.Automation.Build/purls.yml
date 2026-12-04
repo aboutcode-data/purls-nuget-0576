@@ -1,1 +1,4 @@
 - pkg:nuget/Anarchy.Toolkit.Automation.Build@4.0.1
+- pkg:nuget/Anarchy.Toolkit.Automation.Build@7.0.0
+- pkg:nuget/Anarchy.Toolkit.Automation.Build@8.1.0
+- pkg:nuget/Anarchy.Toolkit.Automation.Build@8.2.0
