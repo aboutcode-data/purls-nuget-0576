@@ -1,2 +1,6 @@
 - pkg:nuget/TouchSocketPro.Dmtp.PixStream@4.2.0
 - pkg:nuget/TouchSocketPro.Dmtp.PixStream@4.2.0-beta.26
+- pkg:nuget/TouchSocketPro.Dmtp.PixStream@4.2.18
+- pkg:nuget/TouchSocketPro.Dmtp.PixStream@4.3.10
+- pkg:nuget/TouchSocketPro.Dmtp.PixStream@4.3.4
+- pkg:nuget/TouchSocketPro.Dmtp.PixStream@5.0.0-beta.28
