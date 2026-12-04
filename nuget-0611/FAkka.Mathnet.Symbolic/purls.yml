@@ -1,1 +1,6 @@
 - pkg:nuget/FAkka.Mathnet.Symbolic@1.0.0
+- pkg:nuget/FAkka.Mathnet.Symbolic@10.1.302-win14
+- pkg:nuget/FAkka.Mathnet.Symbolic@10.1.302-win9
+- pkg:nuget/FAkka.Mathnet.Symbolic@10.1.400-win17
+- pkg:nuget/FAkka.Mathnet.Symbolic@10.1.400-win21
+- pkg:nuget/FAkka.Mathnet.Symbolic@10.2.0
