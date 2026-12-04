@@ -1212,3 +1212,4 @@
 - pkg:nuget/AWSSDK.QuickSight@4.0.6.1
 - pkg:nuget/AWSSDK.QuickSight@4.0.6.3
 - pkg:nuget/AWSSDK.QuickSight@4.0.7.1
+- pkg:nuget/AWSSDK.QuickSight@4.1.3
