@@ -59,6 +59,7 @@
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.25.667-main
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.25.668-main
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.25.669-main
+- pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.27.682-main
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.3.84-main
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.4.106-main
 - pkg:nuget/Credfeto.Exceptions.SourceGenerator@0.0.4.108-main
