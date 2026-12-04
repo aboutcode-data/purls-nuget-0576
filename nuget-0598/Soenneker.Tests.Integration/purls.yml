@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.Tests.Integration@11.0.1103
 - pkg:nuget/Soenneker.Tests.Integration@11.0.1107
 - pkg:nuget/Soenneker.Tests.Integration@11.0.1116
+- pkg:nuget/Soenneker.Tests.Integration@11.0.1130
+- pkg:nuget/Soenneker.Tests.Integration@11.0.1131
+- pkg:nuget/Soenneker.Tests.Integration@11.0.1133
 - pkg:nuget/Soenneker.Tests.Integration@3.0.1
 - pkg:nuget/Soenneker.Tests.Integration@3.0.10
 - pkg:nuget/Soenneker.Tests.Integration@3.0.100
