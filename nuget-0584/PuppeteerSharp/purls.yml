@@ -98,6 +98,7 @@
 - pkg:nuget/PuppeteerSharp@24.39.0
 - pkg:nuget/PuppeteerSharp@25.18.1
 - pkg:nuget/PuppeteerSharp@25.3.4
+- pkg:nuget/PuppeteerSharp@26.0.0
 - pkg:nuget/PuppeteerSharp@3.0.0
 - pkg:nuget/PuppeteerSharp@4.0.0
 - pkg:nuget/PuppeteerSharp@5.0.0
