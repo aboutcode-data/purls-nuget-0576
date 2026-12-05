@@ -1,4 +1,5 @@
 - pkg:nuget/Orleans.Lattice.Membership.Oidc@10.0.0
 - pkg:nuget/Orleans.Lattice.Membership.Oidc@10.2.0
+- pkg:nuget/Orleans.Lattice.Membership.Oidc@10.5.0
 - pkg:nuget/Orleans.Lattice.Membership.Oidc@9.5.0
 - pkg:nuget/Orleans.Lattice.Membership.Oidc@9.9.0
