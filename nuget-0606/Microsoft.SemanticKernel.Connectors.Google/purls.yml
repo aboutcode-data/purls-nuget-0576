@@ -75,4 +75,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.Google@1.70.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.Google@1.79.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.Google@1.8.0-alpha
+- pkg:nuget/Microsoft.SemanticKernel.Connectors.Google@1.83.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Connectors.Google@1.9.0-alpha

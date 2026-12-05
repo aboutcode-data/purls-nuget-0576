@@ -72,4 +72,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Agents.OpenAI@1.68.0-preview
 - pkg:nuget/Microsoft.SemanticKernel.Agents.OpenAI@1.70.0-preview
 - pkg:nuget/Microsoft.SemanticKernel.Agents.OpenAI@1.79.0-preview
+- pkg:nuget/Microsoft.SemanticKernel.Agents.OpenAI@1.83.0-preview
 - pkg:nuget/Microsoft.SemanticKernel.Agents.OpenAI@1.9.0-alpha
