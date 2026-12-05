@@ -6,6 +6,11 @@
 - pkg:nuget/OBaseImage@26.10.31
 - pkg:nuget/OBaseImage@26.10.35
 - pkg:nuget/OBaseImage@26.11.1
+- pkg:nuget/OBaseImage@26.11.16
+- pkg:nuget/OBaseImage@26.11.19
+- pkg:nuget/OBaseImage@26.11.20
+- pkg:nuget/OBaseImage@26.11.30
+- pkg:nuget/OBaseImage@26.12.1
 - pkg:nuget/OBaseImage@26.3.26
 - pkg:nuget/OBaseImage@26.3.27
 - pkg:nuget/OBaseImage@26.3.28
