@@ -2,5 +2,6 @@
 - pkg:nuget/OwnAudioSharp.Basic@3.0.13
 - pkg:nuget/OwnAudioSharp.Basic@3.0.7
 - pkg:nuget/OwnAudioSharp.Basic@4.0.0-preview.28
+- pkg:nuget/OwnAudioSharp.Basic@4.0.13
 - pkg:nuget/OwnAudioSharp.Basic@4.0.6-preview.1
 - pkg:nuget/OwnAudioSharp.Basic@4.0.8-preview.8
