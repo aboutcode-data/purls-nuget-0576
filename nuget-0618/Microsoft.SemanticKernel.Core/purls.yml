@@ -120,4 +120,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Core@1.70.0
 - pkg:nuget/Microsoft.SemanticKernel.Core@1.79.0
 - pkg:nuget/Microsoft.SemanticKernel.Core@1.8.0
+- pkg:nuget/Microsoft.SemanticKernel.Core@1.83.0
 - pkg:nuget/Microsoft.SemanticKernel.Core@1.9.0
