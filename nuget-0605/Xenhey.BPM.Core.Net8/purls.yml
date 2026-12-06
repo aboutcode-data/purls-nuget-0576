@@ -75,3 +75,5 @@
 - pkg:nuget/Xenhey.BPM.Core.Net8@1.0.77
 - pkg:nuget/Xenhey.BPM.Core.Net8@1.0.8
 - pkg:nuget/Xenhey.BPM.Core.Net8@1.0.9
+- pkg:nuget/Xenhey.BPM.Core.Net8@2.0.11
+- pkg:nuget/Xenhey.BPM.Core.Net8@2.0.12
