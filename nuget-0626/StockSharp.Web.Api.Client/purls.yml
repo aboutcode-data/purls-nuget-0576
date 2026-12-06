@@ -85,6 +85,7 @@
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.194
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.196
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.20
+- pkg:nuget/StockSharp.Web.Api.Client@5.0.202
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.21
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.22
 - pkg:nuget/StockSharp.Web.Api.Client@5.0.23
