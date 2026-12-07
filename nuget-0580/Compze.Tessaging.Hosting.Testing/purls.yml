@@ -3,6 +3,8 @@
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.11.12-alpha
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.11.13-alpha
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.12.0-alpha
+- pkg:nuget/Compze.Tessaging.Hosting.Testing@0.12.12-alpha
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.12.4-alpha
+- pkg:nuget/Compze.Tessaging.Hosting.Testing@0.15.0-alpha
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.3.0-alpha
 - pkg:nuget/Compze.Tessaging.Hosting.Testing@0.8.4-alpha
