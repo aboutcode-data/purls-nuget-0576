@@ -34,6 +34,8 @@
 - pkg:nuget/Soenneker.Librarian.Cosmos@11.0.297
 - pkg:nuget/Soenneker.Librarian.Cosmos@11.0.305
 - pkg:nuget/Soenneker.Librarian.Cosmos@11.0.313
+- pkg:nuget/Soenneker.Librarian.Cosmos@11.0.328
+- pkg:nuget/Soenneker.Librarian.Cosmos@11.0.330
 - pkg:nuget/Soenneker.Librarian.Cosmos@4.0.100
 - pkg:nuget/Soenneker.Librarian.Cosmos@4.0.108
 - pkg:nuget/Soenneker.Librarian.Cosmos@4.0.57
