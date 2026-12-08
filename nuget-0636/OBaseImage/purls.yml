@@ -29,3 +29,4 @@
 - pkg:nuget/OBaseImage@26.9.21
 - pkg:nuget/OBaseImage@26.9.29
 - pkg:nuget/OBaseImage@27.0.1
+- pkg:nuget/OBaseImage@27.0.3
