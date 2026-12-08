@@ -13,6 +13,7 @@
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.28.16
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.28.8
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.29.0-PreRelease
+- pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.29.16
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.29.8
 - pkg:nuget/Dynamicweb.OpenTelemetry.Azure@10.30.4
