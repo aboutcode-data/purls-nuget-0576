@@ -5,6 +5,7 @@
 - pkg:nuget/tiwater.convert.cli@0.9.34
 - pkg:nuget/tiwater.convert.cli@0.9.35
 - pkg:nuget/tiwater.convert.cli@0.9.37
+- pkg:nuget/tiwater.convert.cli@0.9.43
 - pkg:nuget/tiwater.convert.cli@0.9.6
 - pkg:nuget/tiwater.convert.cli@0.9.7
 - pkg:nuget/tiwater.convert.cli@0.9.8
