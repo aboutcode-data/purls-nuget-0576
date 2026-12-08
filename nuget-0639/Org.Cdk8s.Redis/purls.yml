@@ -321,3 +321,4 @@
 - pkg:nuget/Org.Cdk8s.Redis@0.1.917
 - pkg:nuget/Org.Cdk8s.Redis@0.1.931
 - pkg:nuget/Org.Cdk8s.Redis@0.1.944
+- pkg:nuget/Org.Cdk8s.Redis@0.1.974
