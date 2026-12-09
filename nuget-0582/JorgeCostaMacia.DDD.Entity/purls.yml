@@ -3,3 +3,4 @@
 - pkg:nuget/JorgeCostaMacia.DDD.Entity@11.2.0
 - pkg:nuget/JorgeCostaMacia.DDD.Entity@12.0.1-dev.18
 - pkg:nuget/JorgeCostaMacia.DDD.Entity@13.0.0
+- pkg:nuget/JorgeCostaMacia.DDD.Entity@13.0.1
