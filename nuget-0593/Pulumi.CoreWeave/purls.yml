@@ -29,3 +29,5 @@
 - pkg:nuget/Pulumi.CoreWeave@1.1.0-alpha.1793684874
 - pkg:nuget/Pulumi.CoreWeave@1.1.0-alpha.1794375765
 - pkg:nuget/Pulumi.CoreWeave@1.1.0-alpha.1794479432
+- pkg:nuget/Pulumi.CoreWeave@1.1.0-alpha.1796795141
+- pkg:nuget/Pulumi.CoreWeave@1.1.0-alpha.1796841808
