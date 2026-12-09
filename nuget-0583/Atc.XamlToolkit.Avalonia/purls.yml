@@ -33,3 +33,5 @@
 - pkg:nuget/Atc.XamlToolkit.Avalonia@3.2.0
 - pkg:nuget/Atc.XamlToolkit.Avalonia@3.2.1
 - pkg:nuget/Atc.XamlToolkit.Avalonia@4.0.0
+- pkg:nuget/Atc.XamlToolkit.Avalonia@4.1.0
+- pkg:nuget/Atc.XamlToolkit.Avalonia@4.1.1
