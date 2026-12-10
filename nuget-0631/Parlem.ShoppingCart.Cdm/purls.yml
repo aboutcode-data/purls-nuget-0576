@@ -26,6 +26,7 @@
 - pkg:nuget/Parlem.ShoppingCart.Cdm@10.0.1-beta1
 - pkg:nuget/Parlem.ShoppingCart.Cdm@10.0.3
 - pkg:nuget/Parlem.ShoppingCart.Cdm@10.0.4-beta1
+- pkg:nuget/Parlem.ShoppingCart.Cdm@10.0.5
 - pkg:nuget/Parlem.ShoppingCart.Cdm@7.0.0
 - pkg:nuget/Parlem.ShoppingCart.Cdm@7.0.1
 - pkg:nuget/Parlem.ShoppingCart.Cdm@7.0.10
