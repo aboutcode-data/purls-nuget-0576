@@ -887,3 +887,4 @@
 - pkg:nuget/AWSSDK.DevOpsGuru@4.0.100.5
 - pkg:nuget/AWSSDK.DevOpsGuru@4.0.100.8
 - pkg:nuget/AWSSDK.DevOpsGuru@4.0.2.5
+- pkg:nuget/AWSSDK.DevOpsGuru@4.1.0.5

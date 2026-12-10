@@ -999,3 +999,4 @@
 - pkg:nuget/AWSSDK.Synthetics@4.0.8.31
 - pkg:nuget/AWSSDK.Synthetics@4.0.9
 - pkg:nuget/AWSSDK.Synthetics@4.0.9.4
+- pkg:nuget/AWSSDK.Synthetics@4.1.0.5

@@ -1270,3 +1270,4 @@
 - pkg:nuget/AWSSDK.Inspector@4.0.2.31
 - pkg:nuget/AWSSDK.Inspector@4.0.3.4
 - pkg:nuget/AWSSDK.Inspector@4.1.0
+- pkg:nuget/AWSSDK.Inspector@4.1.0.5
