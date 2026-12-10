@@ -14,6 +14,7 @@
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@11.0.432
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@11.0.434
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@11.0.436
+- pkg:nuget/Soenneker.HighLevel.ClientUtil@11.0.446
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@3.0.14
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@3.0.18
 - pkg:nuget/Soenneker.HighLevel.ClientUtil@3.0.4
