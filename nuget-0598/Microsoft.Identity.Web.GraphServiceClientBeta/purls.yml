@@ -68,5 +68,6 @@
 - pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.14.2
 - pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.16.1
 - pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.17.0
+- pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.19.0
 - pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.6.0
 - pkg:nuget/Microsoft.Identity.Web.GraphServiceClientBeta@4.7.0
