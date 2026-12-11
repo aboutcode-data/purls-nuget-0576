@@ -36,6 +36,7 @@
 - pkg:nuget/CMSImport.Core@17.0.1
 - pkg:nuget/CMSImport.Core@17.2.0
 - pkg:nuget/CMSImport.Core@18.1.0
+- pkg:nuget/CMSImport.Core@19.0.0
 - pkg:nuget/CMSImport.Core@4.0.0
 - pkg:nuget/CMSImport.Core@4.1.1
 - pkg:nuget/CMSImport.Core@4.2.0
