@@ -473,3 +473,4 @@
 - pkg:nuget/AWSSDK.AppFabric@4.0.3.3
 - pkg:nuget/AWSSDK.AppFabric@4.1.1
 - pkg:nuget/AWSSDK.AppFabric@4.1.1.2
+- pkg:nuget/AWSSDK.AppFabric@4.1.1.3
