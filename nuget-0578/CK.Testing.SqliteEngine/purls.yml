@@ -10,4 +10,5 @@
 - pkg:nuget/CK.Testing.SqliteEngine@14.1.1
 - pkg:nuget/CK.Testing.SqliteEngine@15.0.0
 - pkg:nuget/CK.Testing.SqliteEngine@15.1.1
+- pkg:nuget/CK.Testing.SqliteEngine@17.0.0
 - pkg:nuget/CK.Testing.SqliteEngine@9.0.0
