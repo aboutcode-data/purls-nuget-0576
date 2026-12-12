@@ -73,6 +73,7 @@
 - pkg:nuget/Pulumi.Harness@0.18.0-alpha.1794464098
 - pkg:nuget/Pulumi.Harness@0.18.0-alpha.1795673768
 - pkg:nuget/Pulumi.Harness@0.18.0-alpha.1796354899
+- pkg:nuget/Pulumi.Harness@0.19.0-alpha.1797003050
 - pkg:nuget/Pulumi.Harness@0.2.0
 - pkg:nuget/Pulumi.Harness@0.2.0-alpha.1720763117
 - pkg:nuget/Pulumi.Harness@0.2.0-alpha.1720849528
