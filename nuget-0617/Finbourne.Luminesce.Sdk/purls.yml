@@ -524,3 +524,4 @@
 - pkg:nuget/Finbourne.Luminesce.Sdk@2.5.87
 - pkg:nuget/Finbourne.Luminesce.Sdk@2.5.89
 - pkg:nuget/Finbourne.Luminesce.Sdk@2.5.91
+- pkg:nuget/Finbourne.Luminesce.Sdk@3.0.5
