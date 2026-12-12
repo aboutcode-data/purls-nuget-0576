@@ -648,3 +648,4 @@
 - pkg:nuget/Pulumi.Docker@5.4.0-alpha.1794463236
 - pkg:nuget/Pulumi.Docker@5.4.0-alpha.1794549571
 - pkg:nuget/Pulumi.Docker@5.4.0-alpha.1796796107
+- pkg:nuget/Pulumi.Docker@5.4.0-alpha.1797003148
