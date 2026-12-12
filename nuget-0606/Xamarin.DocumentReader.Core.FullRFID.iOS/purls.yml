@@ -71,6 +71,7 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.11.4059-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.11.4120-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.12.4195-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.12.4211-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.2.1640-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.3.2019-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.FullRFID.iOS@9.3.2107
