@@ -201,3 +201,4 @@
 - pkg:nuget/Finbourne.Workflow.Sdk@2.4.5
 - pkg:nuget/Finbourne.Workflow.Sdk@2.4.6
 - pkg:nuget/Finbourne.Workflow.Sdk@2.4.8
+- pkg:nuget/Finbourne.Workflow.Sdk@3.0.6
