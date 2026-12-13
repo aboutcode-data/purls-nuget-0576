@@ -645,3 +645,5 @@
 - pkg:nuget/I-Synergy.Framework.MessageBus.Azure@2026.11206.12342-preview
 - pkg:nuget/I-Synergy.Framework.MessageBus.Azure@2026.11208.10631-preview
 - pkg:nuget/I-Synergy.Framework.MessageBus.Azure@2026.11212.10227-preview
+- pkg:nuget/I-Synergy.Framework.MessageBus.Azure@2026.11213.10012-preview
+- pkg:nuget/I-Synergy.Framework.MessageBus.Azure@2026.11213.10036-preview
