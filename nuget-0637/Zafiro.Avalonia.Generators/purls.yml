@@ -24,3 +24,4 @@
 - pkg:nuget/Zafiro.Avalonia.Generators@52.0.4
 - pkg:nuget/Zafiro.Avalonia.Generators@53.4.0
 - pkg:nuget/Zafiro.Avalonia.Generators@53.4.1
+- pkg:nuget/Zafiro.Avalonia.Generators@54.0.0
