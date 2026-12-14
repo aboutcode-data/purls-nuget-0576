@@ -11,3 +11,5 @@
 - pkg:nuget/ANcpLua.NET.Sdk.Templates@5.1.11
 - pkg:nuget/ANcpLua.NET.Sdk.Templates@5.1.19
 - pkg:nuget/ANcpLua.NET.Sdk.Templates@6.0.1
+- pkg:nuget/ANcpLua.NET.Sdk.Templates@6.2.0
+- pkg:nuget/ANcpLua.NET.Sdk.Templates@6.2.1
