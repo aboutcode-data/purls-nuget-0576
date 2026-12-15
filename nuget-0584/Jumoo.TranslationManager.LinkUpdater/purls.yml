@@ -90,6 +90,7 @@
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@16.0.2
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@16.0.3
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@16.1.0
+- pkg:nuget/Jumoo.TranslationManager.LinkUpdater@17.13.0
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@17.2.1
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@17.2.4
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@17.5.3
@@ -101,6 +102,7 @@
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@18.3.0
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@18.4.0
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@18.5.0
+- pkg:nuget/Jumoo.TranslationManager.LinkUpdater@18.7.0
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@19.0.0-beta01
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@2.0.0-Beta2
 - pkg:nuget/Jumoo.TranslationManager.LinkUpdater@2.0.1
