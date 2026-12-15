@@ -109,6 +109,7 @@
 - pkg:nuget/StockSharp.MoexLchi@5.0.196
 - pkg:nuget/StockSharp.MoexLchi@5.0.2
 - pkg:nuget/StockSharp.MoexLchi@5.0.20
+- pkg:nuget/StockSharp.MoexLchi@5.0.200
 - pkg:nuget/StockSharp.MoexLchi@5.0.21
 - pkg:nuget/StockSharp.MoexLchi@5.0.22
 - pkg:nuget/StockSharp.MoexLchi@5.0.23
