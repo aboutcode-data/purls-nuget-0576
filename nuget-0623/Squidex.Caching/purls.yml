@@ -132,6 +132,7 @@
 - pkg:nuget/Squidex.Caching@7.8.0
 - pkg:nuget/Squidex.Caching@7.9.0
 - pkg:nuget/Squidex.Caching@8.0.1
+- pkg:nuget/Squidex.Caching@8.0.10
 - pkg:nuget/Squidex.Caching@8.0.2
 - pkg:nuget/Squidex.Caching@8.0.3
 - pkg:nuget/Squidex.Caching@8.0.5
