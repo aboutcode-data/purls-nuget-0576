@@ -14,6 +14,9 @@
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.205
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.211
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.212
+- pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.216
+- pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.218
+- pkg:nuget/Soenneker.Wikimedia.HttpClients@11.0.223
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@4.0.110
 - pkg:nuget/Soenneker.Wikimedia.HttpClients@4.0.131
