@@ -272,6 +272,7 @@
 - pkg:nuget/Xbim.Flex.Client@2.0.551-develop
 - pkg:nuget/Xbim.Flex.Client@2.0.552
 - pkg:nuget/Xbim.Flex.Client@2.0.571
+- pkg:nuget/Xbim.Flex.Client@2.0.588
 - pkg:nuget/Xbim.Flex.Client@3.0.476-workflows-version-3
 - pkg:nuget/Xbim.Flex.Client@3.0.477-workflows-version-3
 - pkg:nuget/Xbim.Flex.Client@3.0.478-workflows-version-3
