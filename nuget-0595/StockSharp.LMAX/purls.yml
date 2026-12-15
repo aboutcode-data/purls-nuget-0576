@@ -41,6 +41,7 @@
 - pkg:nuget/StockSharp.LMAX@5.0.19
 - pkg:nuget/StockSharp.LMAX@5.0.2
 - pkg:nuget/StockSharp.LMAX@5.0.20
+- pkg:nuget/StockSharp.LMAX@5.0.201
 - pkg:nuget/StockSharp.LMAX@5.0.21
 - pkg:nuget/StockSharp.LMAX@5.0.22
 - pkg:nuget/StockSharp.LMAX@5.0.23

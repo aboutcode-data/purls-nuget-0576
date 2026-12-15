@@ -120,6 +120,7 @@
 - pkg:nuget/StockSharp.CSV@5.0.205
 - pkg:nuget/StockSharp.CSV@5.0.206
 - pkg:nuget/StockSharp.CSV@5.0.21
+- pkg:nuget/StockSharp.CSV@5.0.211
 - pkg:nuget/StockSharp.CSV@5.0.22
 - pkg:nuget/StockSharp.CSV@5.0.23
 - pkg:nuget/StockSharp.CSV@5.0.24
