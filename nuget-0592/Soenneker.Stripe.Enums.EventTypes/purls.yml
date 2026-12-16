@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@11.0.82
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@11.0.83
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@11.0.85
+- pkg:nuget/Soenneker.Stripe.Enums.EventTypes@11.0.93
+- pkg:nuget/Soenneker.Stripe.Enums.EventTypes@11.0.95
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@3.0.1
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@3.0.2
 - pkg:nuget/Soenneker.Stripe.Enums.EventTypes@3.0.3
