@@ -115,3 +115,6 @@
 - pkg:nuget/G4mvc@6.0.0-beta.supportforrazorpages.83
 - pkg:nuget/G4mvc@6.0.0-beta.supportforrazorpages.84
 - pkg:nuget/G4mvc@6.0.0-beta.supportforrazorpages.85
+- pkg:nuget/G4mvc@7.0.0-beta.systemtextjsoncves.206
+- pkg:nuget/G4mvc@7.0.0-preview.207
+- pkg:nuget/G4mvc@7.0.1
