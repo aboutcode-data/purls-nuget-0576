@@ -1202,4 +1202,5 @@
 - pkg:nuget/AWSSDK.FSx@4.0.9.15
 - pkg:nuget/AWSSDK.FSx@4.0.9.16
 - pkg:nuget/AWSSDK.FSx@4.0.9.17
+- pkg:nuget/AWSSDK.FSx@4.1.100
 - pkg:nuget/AWSSDK.FSx@4.1.2.3
