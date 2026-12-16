@@ -1,3 +1,4 @@
+- pkg:nuget/Soenneker.LinkedIn.OpenApiClient@11.0.106
 - pkg:nuget/Soenneker.LinkedIn.OpenApiClient@11.0.43
 - pkg:nuget/Soenneker.LinkedIn.OpenApiClient@11.0.44
 - pkg:nuget/Soenneker.LinkedIn.OpenApiClient@11.0.46
