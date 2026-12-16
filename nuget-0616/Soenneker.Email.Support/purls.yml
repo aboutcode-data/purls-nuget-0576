@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Email.Support@11.0.480
 - pkg:nuget/Soenneker.Email.Support@11.0.485
 - pkg:nuget/Soenneker.Email.Support@11.0.494
+- pkg:nuget/Soenneker.Email.Support@11.0.502
+- pkg:nuget/Soenneker.Email.Support@11.0.504
 - pkg:nuget/Soenneker.Email.Support@3.0.1
 - pkg:nuget/Soenneker.Email.Support@3.0.10
 - pkg:nuget/Soenneker.Email.Support@3.0.11
