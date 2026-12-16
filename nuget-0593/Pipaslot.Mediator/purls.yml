@@ -62,3 +62,4 @@
 - pkg:nuget/Pipaslot.Mediator@8.2.0
 - pkg:nuget/Pipaslot.Mediator@8.2.1
 - pkg:nuget/Pipaslot.Mediator@8.2.2
+- pkg:nuget/Pipaslot.Mediator@9.2.1
