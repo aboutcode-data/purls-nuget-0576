@@ -394,3 +394,4 @@
 - pkg:nuget/Ahsoka.DeveloperTools.Core@5.9.1-zzz-develop.14
 - pkg:nuget/Ahsoka.DeveloperTools.Core@5.9.1-zzz-develop.3
 - pkg:nuget/Ahsoka.DeveloperTools.Core@5.9.1-zzz-develop.8
+- pkg:nuget/Ahsoka.DeveloperTools.Core@6.3.0
