@@ -29,6 +29,10 @@
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.239
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.241
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.252
+- pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.261
+- pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.262
+- pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.265
+- pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@11.0.266
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@4.0.18
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@4.0.23
 - pkg:nuget/Soenneker.Blazor.Cloudflare.AiSearch@4.0.24
