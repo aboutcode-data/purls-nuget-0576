@@ -295,6 +295,8 @@
 - pkg:nuget/FonsecaFramework.Asp@2026.10.25.1
 - pkg:nuget/FonsecaFramework.Asp@2026.11.24.1
 - pkg:nuget/FonsecaFramework.Asp@2026.12.13.1
+- pkg:nuget/FonsecaFramework.Asp@2026.12.17.1
+- pkg:nuget/FonsecaFramework.Asp@2026.12.17.2
 - pkg:nuget/FonsecaFramework.Asp@2026.3.18.1
 - pkg:nuget/FonsecaFramework.Asp@2026.3.26.1
 - pkg:nuget/FonsecaFramework.Asp@2026.3.26.2
