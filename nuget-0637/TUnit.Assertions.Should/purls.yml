@@ -18,3 +18,5 @@
 - pkg:nuget/TUnit.Assertions.Should@1.90.1-beta
 - pkg:nuget/TUnit.Assertions.Should@1.90.3-beta
 - pkg:nuget/TUnit.Assertions.Should@1.91.1-beta
+- pkg:nuget/TUnit.Assertions.Should@1.95.2-beta
+- pkg:nuget/TUnit.Assertions.Should@1.95.3-beta
