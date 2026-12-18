@@ -1064,3 +1064,4 @@
 - pkg:nuget/AWSSDK.SimpleEmailV2@4.0.5.2
 - pkg:nuget/AWSSDK.SimpleEmailV2@4.0.5.4
 - pkg:nuget/AWSSDK.SimpleEmailV2@4.0.9
+- pkg:nuget/AWSSDK.SimpleEmailV2@4.1.101.1

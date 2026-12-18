@@ -804,3 +804,4 @@
 - pkg:nuget/AWSSDK.Route53RecoveryCluster@4.0.3.4
 - pkg:nuget/AWSSDK.Route53RecoveryCluster@4.1.0
 - pkg:nuget/AWSSDK.Route53RecoveryCluster@4.1.0.5
+- pkg:nuget/AWSSDK.Route53RecoveryCluster@4.1.100.1
