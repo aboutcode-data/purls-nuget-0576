@@ -28,4 +28,5 @@
 - pkg:nuget/Sekiban.Dcb.CosmosDb@10.8.0
 - pkg:nuget/Sekiban.Dcb.CosmosDb@10.8.1
 - pkg:nuget/Sekiban.Dcb.CosmosDb@11.0.1-preview02
+- pkg:nuget/Sekiban.Dcb.CosmosDb@11.1.0
 - pkg:nuget/Sekiban.Dcb.CosmosDb@9.1.9
