@@ -170,3 +170,4 @@
 - pkg:nuget/WireMock.Net.Matchers.CSharpCode@2.15.0
 - pkg:nuget/WireMock.Net.Matchers.CSharpCode@2.2.0
 - pkg:nuget/WireMock.Net.Matchers.CSharpCode@2.20.0
+- pkg:nuget/WireMock.Net.Matchers.CSharpCode@2.37.0
