@@ -11,6 +11,7 @@
 - pkg:nuget/Pipaslot.Mediator@1.2.0
 - pkg:nuget/Pipaslot.Mediator@1.2.0-beta01
 - pkg:nuget/Pipaslot.Mediator@1.2.1
+- pkg:nuget/Pipaslot.Mediator@10.1.0
 - pkg:nuget/Pipaslot.Mediator@2.0.0
 - pkg:nuget/Pipaslot.Mediator@2.0.1
 - pkg:nuget/Pipaslot.Mediator@2.1.0
