@@ -11,5 +11,8 @@
 - pkg:nuget/OBaseWhisper@26.9.21
 - pkg:nuget/OBaseWhisper@26.9.29
 - pkg:nuget/OBaseWhisper@27.0.1
+- pkg:nuget/OBaseWhisper@27.0.11
+- pkg:nuget/OBaseWhisper@27.0.12
+- pkg:nuget/OBaseWhisper@27.0.13
 - pkg:nuget/OBaseWhisper@27.0.3
 - pkg:nuget/OBaseWhisper@27.0.5
