@@ -4,3 +4,6 @@
 - pkg:nuget/Morph.Wopi@1.23.8
 - pkg:nuget/Morph.Wopi@1.33.1
 - pkg:nuget/Morph.Wopi@1.33.3
+- pkg:nuget/Morph.Wopi@1.42.0
+- pkg:nuget/Morph.Wopi@1.45.0
+- pkg:nuget/Morph.Wopi@1.47.0
