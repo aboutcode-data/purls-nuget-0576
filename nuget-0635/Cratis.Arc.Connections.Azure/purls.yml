@@ -28,4 +28,15 @@
 - pkg:nuget/Cratis.Arc.Connections.Azure@24.1.0
 - pkg:nuget/Cratis.Arc.Connections.Azure@24.5.0
 - pkg:nuget/Cratis.Arc.Connections.Azure@24.7.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.11.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.16.1
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.17.1
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.17.2
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.18.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.20.1
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.29.0
 - pkg:nuget/Cratis.Arc.Connections.Azure@25.3.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.31.1
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.35.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.48.0
+- pkg:nuget/Cratis.Arc.Connections.Azure@25.68.0
