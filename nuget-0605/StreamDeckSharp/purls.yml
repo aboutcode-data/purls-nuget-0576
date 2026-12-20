@@ -6,6 +6,7 @@
 - pkg:nuget/StreamDeckSharp@0.3.5
 - pkg:nuget/StreamDeckSharp@1.0.0
 - pkg:nuget/StreamDeckSharp@1.1.0
+- pkg:nuget/StreamDeckSharp@11.0.0-beta.2
 - pkg:nuget/StreamDeckSharp@2.0.0
 - pkg:nuget/StreamDeckSharp@2.1.0
 - pkg:nuget/StreamDeckSharp@2.2.0
