@@ -99,3 +99,5 @@
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Playwright@1.4.0
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Playwright@1.5.0
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Playwright@1.6.1
+- pkg:nuget/Ossa.TestFramework.UIIntegration.Playwright@1.8.0
+- pkg:nuget/Ossa.TestFramework.UIIntegration.Playwright@1.8.0-beta0001
