@@ -26,3 +26,4 @@
 - pkg:nuget/LLamaSharp.Backend.Cuda12@0.8.0
 - pkg:nuget/LLamaSharp.Backend.Cuda12@0.8.1
 - pkg:nuget/LLamaSharp.Backend.Cuda12@0.9.1
+- pkg:nuget/LLamaSharp.Backend.Cuda12@1.1.2
