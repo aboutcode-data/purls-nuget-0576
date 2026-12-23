@@ -34,6 +34,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.1188
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.1206
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.1208
+- pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.1211
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.948
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.962
 - pkg:nuget/Soenneker.ServiceBus.Receptors.Email@11.0.966
