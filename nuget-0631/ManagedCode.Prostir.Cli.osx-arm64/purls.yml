@@ -4,3 +4,5 @@
 - pkg:nuget/ManagedCode.Prostir.Cli.osx-arm64@0.4.261016.5
 - pkg:nuget/ManagedCode.Prostir.Cli.osx-arm64@0.4.261021.4
 - pkg:nuget/ManagedCode.Prostir.Cli.osx-arm64@0.5.261030.2
+- pkg:nuget/ManagedCode.Prostir.Cli.osx-arm64@0.5.261222.3
+- pkg:nuget/ManagedCode.Prostir.Cli.osx-arm64@0.5.261223.2
