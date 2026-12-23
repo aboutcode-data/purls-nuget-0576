@@ -15,6 +15,8 @@
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@11.0.402
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@11.0.411
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@11.0.423
+- pkg:nuget/Soenneker.Stripe.InvoiceItems@11.0.440
+- pkg:nuget/Soenneker.Stripe.InvoiceItems@11.0.443
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@3.0.1
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@3.0.10
 - pkg:nuget/Soenneker.Stripe.InvoiceItems@3.0.11
