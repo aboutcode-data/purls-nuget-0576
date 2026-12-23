@@ -33,3 +33,4 @@
 - pkg:nuget/NativeSockets@1.7.1
 - pkg:nuget/NativeSockets@1.7.5
 - pkg:nuget/NativeSockets@1.7.6
+- pkg:nuget/NativeSockets@1.8.2
