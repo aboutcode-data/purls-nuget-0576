@@ -13,6 +13,7 @@
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@11.0.311
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@11.0.312
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@11.0.317
+- pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@11.0.327
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@4.0.105
 - pkg:nuget/Soenneker.Adyen.OpenApiClientUtil@4.0.110

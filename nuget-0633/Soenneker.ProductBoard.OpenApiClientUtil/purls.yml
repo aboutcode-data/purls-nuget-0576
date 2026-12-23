@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@11.0.262
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@11.0.279
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@11.0.281
+- pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@11.0.282
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@4.0.105
 - pkg:nuget/Soenneker.ProductBoard.OpenApiClientUtil@4.0.125
