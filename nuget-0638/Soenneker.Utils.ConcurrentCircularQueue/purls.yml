@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@11.0.218
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@11.0.226
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@11.0.230
+- pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@11.0.232
+- pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@11.0.233
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@2.1.1
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@2.1.10
 - pkg:nuget/Soenneker.Utils.ConcurrentCircularQueue@2.1.11
