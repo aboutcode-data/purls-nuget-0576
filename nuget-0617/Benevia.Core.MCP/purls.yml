@@ -134,6 +134,7 @@
 - pkg:nuget/Benevia.Core.MCP@0.10.5-ci.940
 - pkg:nuget/Benevia.Core.MCP@0.10.5-ci.943
 - pkg:nuget/Benevia.Core.MCP@0.10.5-ci.946
+- pkg:nuget/Benevia.Core.MCP@0.10.5-ci.958
 - pkg:nuget/Benevia.Core.MCP@0.8.7
 - pkg:nuget/Benevia.Core.MCP@0.8.7-ci.42
 - pkg:nuget/Benevia.Core.MCP@0.8.7-ci.43
