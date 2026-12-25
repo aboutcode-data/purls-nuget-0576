@@ -47,6 +47,7 @@
 - pkg:nuget/IcmDll@2.0.5
 - pkg:nuget/IcmDll@2.0.7
 - pkg:nuget/IcmDll@2.0.9
+- pkg:nuget/IcmDll@3.0.3
 - pkg:nuget/IcmDll@3.9.20
 - pkg:nuget/IcmDll@3.9.21
 - pkg:nuget/IcmDll@6.0.22
