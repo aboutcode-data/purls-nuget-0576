@@ -12,3 +12,4 @@
 - pkg:nuget/Hyperbee.Pipeline.Auth@2.1.0
 - pkg:nuget/Hyperbee.Pipeline.Auth@2.11.1
 - pkg:nuget/Hyperbee.Pipeline.Auth@2.16.0
+- pkg:nuget/Hyperbee.Pipeline.Auth@3.2.1
