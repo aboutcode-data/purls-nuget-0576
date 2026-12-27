@@ -15,6 +15,7 @@
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@2.1.1
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@2.14.0
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@2.14.1
+- pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@2.15.0
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@3.1.1
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@3.11.1
 - pkg:nuget/Umbraco.Community.Merchello.Core.SqlServer@3.14.0
