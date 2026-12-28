@@ -1,3 +1,6 @@
+- pkg:nuget/IronHive.Cli@0.101.0
+- pkg:nuget/IronHive.Cli@0.102.0
+- pkg:nuget/IronHive.Cli@0.103.0
 - pkg:nuget/IronHive.Cli@0.11.0
 - pkg:nuget/IronHive.Cli@0.11.1
 - pkg:nuget/IronHive.Cli@0.19.5
