@@ -78,6 +78,7 @@
 - pkg:nuget/Google.Api.Gax.Rest@4.11.0
 - pkg:nuget/Google.Api.Gax.Rest@4.11.1
 - pkg:nuget/Google.Api.Gax.Rest@4.15.2
+- pkg:nuget/Google.Api.Gax.Rest@4.16.1
 - pkg:nuget/Google.Api.Gax.Rest@4.2.0
 - pkg:nuget/Google.Api.Gax.Rest@4.2.0-alpha01
 - pkg:nuget/Google.Api.Gax.Rest@4.2.0-alpha04
