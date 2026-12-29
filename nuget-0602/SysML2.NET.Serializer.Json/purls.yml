@@ -16,3 +16,4 @@
 - pkg:nuget/SysML2.NET.Serializer.Json@0.7.0
 - pkg:nuget/SysML2.NET.Serializer.Json@0.8.0
 - pkg:nuget/SysML2.NET.Serializer.Json@0.9.0
+- pkg:nuget/SysML2.NET.Serializer.Json@1.0.0
