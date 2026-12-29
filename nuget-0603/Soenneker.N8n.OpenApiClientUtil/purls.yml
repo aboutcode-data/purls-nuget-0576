@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@11.0.318
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@11.0.322
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@11.0.324
+- pkg:nuget/Soenneker.N8n.OpenApiClientUtil@11.0.329
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@4.0.111
 - pkg:nuget/Soenneker.N8n.OpenApiClientUtil@4.0.114
