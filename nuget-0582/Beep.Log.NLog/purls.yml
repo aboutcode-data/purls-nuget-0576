@@ -14,3 +14,7 @@
 - pkg:nuget/Beep.Log.NLog@1.0.6
 - pkg:nuget/Beep.Log.NLog@1.0.7-build.33
 - pkg:nuget/Beep.Log.NLog@1.0.7-build.34
+- pkg:nuget/Beep.Log.NLog@1.1.0
+- pkg:nuget/Beep.Log.NLog@1.1.1
+- pkg:nuget/Beep.Log.NLog@1.1.1-build.62
+- pkg:nuget/Beep.Log.NLog@1.1.1-build.63
