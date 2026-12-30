@@ -28,3 +28,4 @@
 - pkg:nuget/DNX.Extensions@1.4.25116.1991
 - pkg:nuget/DNX.Extensions@1.4.25131.2021-beta
 - pkg:nuget/DNX.Extensions@1.4.25131.2031
+- pkg:nuget/DNX.Extensions@3.0.26361.2551-beta
