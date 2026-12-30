@@ -57,5 +57,6 @@
 - pkg:nuget/Kronikol.Extensions.Dapper@5.35.2
 - pkg:nuget/Kronikol.Extensions.Dapper@5.4.0
 - pkg:nuget/Kronikol.Extensions.Dapper@5.4.2
+- pkg:nuget/Kronikol.Extensions.Dapper@5.43.0
 - pkg:nuget/Kronikol.Extensions.Dapper@5.6.0
 - pkg:nuget/Kronikol.Extensions.Dapper@5.7.3

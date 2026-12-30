@@ -57,5 +57,6 @@
 - pkg:nuget/Kronikol.Extensions.Kafka@5.34.1
 - pkg:nuget/Kronikol.Extensions.Kafka@5.35.2
 - pkg:nuget/Kronikol.Extensions.Kafka@5.4.2
+- pkg:nuget/Kronikol.Extensions.Kafka@5.43.0
 - pkg:nuget/Kronikol.Extensions.Kafka@5.6.0
 - pkg:nuget/Kronikol.Extensions.Kafka@5.7.3
