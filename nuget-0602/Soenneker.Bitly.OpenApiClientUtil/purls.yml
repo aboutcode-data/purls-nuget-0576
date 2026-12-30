@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@11.0.288
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@11.0.293
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@11.0.295
+- pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@11.0.297
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@4.0.111
 - pkg:nuget/Soenneker.Bitly.OpenApiClientUtil@4.0.121
