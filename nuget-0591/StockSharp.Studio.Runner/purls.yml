@@ -78,4 +78,5 @@
 - pkg:nuget/StockSharp.Studio.Runner@5.0.79
 - pkg:nuget/StockSharp.Studio.Runner@5.0.8
 - pkg:nuget/StockSharp.Studio.Runner@5.0.80
+- pkg:nuget/StockSharp.Studio.Runner@5.0.84
 - pkg:nuget/StockSharp.Studio.Runner@5.0.9
