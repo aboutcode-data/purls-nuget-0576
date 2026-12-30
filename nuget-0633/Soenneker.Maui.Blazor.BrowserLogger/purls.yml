@@ -8,6 +8,8 @@
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@11.0.317
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@11.0.322
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@11.0.325
+- pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@11.0.328
+- pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@11.0.332
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@3.0.10
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@3.0.100
 - pkg:nuget/Soenneker.Maui.Blazor.BrowserLogger@3.0.101
