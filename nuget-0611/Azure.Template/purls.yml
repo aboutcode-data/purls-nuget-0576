@@ -288,6 +288,7 @@
 - pkg:nuget/Azure.Template@1.0.3-beta.7
 - pkg:nuget/Azure.Template@1.0.3-beta.700710
 - pkg:nuget/Azure.Template@1.0.3-beta.710043
+- pkg:nuget/Azure.Template@1.0.3-beta.7232968
 - pkg:nuget/Azure.Template@1.0.3-beta.752126
 - pkg:nuget/Azure.Template@1.0.3-beta.756200
 - pkg:nuget/Azure.Template@1.0.3-beta.765452
