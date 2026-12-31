@@ -63,6 +63,7 @@
 - pkg:nuget/Soenneker.Flywheel.Filesystem@11.0.805
 - pkg:nuget/Soenneker.Flywheel.Filesystem@11.0.814
 - pkg:nuget/Soenneker.Flywheel.Filesystem@11.0.818
+- pkg:nuget/Soenneker.Flywheel.Filesystem@11.0.820
 - pkg:nuget/Soenneker.Flywheel.Filesystem@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Filesystem@5.0.106
 - pkg:nuget/Soenneker.Flywheel.Filesystem@5.0.114
