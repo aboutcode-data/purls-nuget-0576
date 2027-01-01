@@ -158,3 +158,5 @@
 - pkg:nuget/NewLife.Remoting.Extensions@3.8.2026.723-beta1615
 - pkg:nuget/NewLife.Remoting.Extensions@4.0.2026.1129-beta0949
 - pkg:nuget/NewLife.Remoting.Extensions@4.1.2026.1201
+- pkg:nuget/NewLife.Remoting.Extensions@4.2.2027.101
+- pkg:nuget/NewLife.Remoting.Extensions@4.2.2027.101-beta1725
