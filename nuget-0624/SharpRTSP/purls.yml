@@ -1,5 +1,6 @@
 - pkg:nuget/SharpRTSP@1.0.0
 - pkg:nuget/SharpRTSP@1.1.0
+- pkg:nuget/SharpRTSP@1.16.0
 - pkg:nuget/SharpRTSP@1.2.0
 - pkg:nuget/SharpRTSP@1.2.1
 - pkg:nuget/SharpRTSP@1.2.2
