@@ -2,6 +2,7 @@
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.1010.3
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.1012.0-alpha.334-vcst-6507
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.1019.0-alpha.362-vcst-6507
+- pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.1019.0-alpha.369-vcst-6507
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.207.0
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.207.0-alpha.188
 - pkg:nuget/VirtoCommerce.PaymentModule.Data.PostgreSql@3.208.0
