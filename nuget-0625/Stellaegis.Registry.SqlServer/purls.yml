@@ -1,1 +1,2 @@
 - pkg:nuget/Stellaegis.Registry.SqlServer@7.0.0
+- pkg:nuget/Stellaegis.Registry.SqlServer@8.2.0
